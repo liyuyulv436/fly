@@ -1,0 +1,13 @@
+fly\croutine.o: freeRTOS\croutine.c
+fly\croutine.o: ./freeRTOS/include/FreeRTOS.h
+fly\croutine.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\croutine.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\croutine.o: ./freeRTOS/FreeRTOSConfig.h
+fly\croutine.o: ./freeRTOS/include/projdefs.h
+fly\croutine.o: ./freeRTOS/include/portable.h
+fly\croutine.o: ./freeRTOS/include/deprecated_definitions.h
+fly\croutine.o: ./freeRTOS/portable/portmacro.h
+fly\croutine.o: ./freeRTOS/include/mpu_wrappers.h
+fly\croutine.o: ./freeRTOS/include/task.h
+fly\croutine.o: ./freeRTOS/include/list.h
+fly\croutine.o: ./freeRTOS/include/croutine.h

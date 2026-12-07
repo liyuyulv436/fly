@@ -1,0 +1,15 @@
+fly\queue.o: freeRTOS\queue.c
+fly\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+fly\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+fly\queue.o: ./freeRTOS/include/FreeRTOS.h
+fly\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\queue.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\queue.o: ./freeRTOS/FreeRTOSConfig.h
+fly\queue.o: ./freeRTOS/include/projdefs.h
+fly\queue.o: ./freeRTOS/include/portable.h
+fly\queue.o: ./freeRTOS/include/deprecated_definitions.h
+fly\queue.o: ./freeRTOS/portable/portmacro.h
+fly\queue.o: ./freeRTOS/include/mpu_wrappers.h
+fly\queue.o: ./freeRTOS/include/task.h
+fly\queue.o: ./freeRTOS/include/list.h
+fly\queue.o: ./freeRTOS/include/queue.h

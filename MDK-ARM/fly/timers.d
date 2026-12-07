@@ -1,0 +1,15 @@
+fly\timers.o: freeRTOS\timers.c
+fly\timers.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+fly\timers.o: ./freeRTOS/include/FreeRTOS.h
+fly\timers.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\timers.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\timers.o: ./freeRTOS/FreeRTOSConfig.h
+fly\timers.o: ./freeRTOS/include/projdefs.h
+fly\timers.o: ./freeRTOS/include/portable.h
+fly\timers.o: ./freeRTOS/include/deprecated_definitions.h
+fly\timers.o: ./freeRTOS/portable/portmacro.h
+fly\timers.o: ./freeRTOS/include/mpu_wrappers.h
+fly\timers.o: ./freeRTOS/include/task.h
+fly\timers.o: ./freeRTOS/include/list.h
+fly\timers.o: ./freeRTOS/include/queue.h
+fly\timers.o: ./freeRTOS/include/timers.h

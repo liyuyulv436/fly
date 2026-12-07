@@ -1,0 +1,15 @@
+fly\event_groups.o: freeRTOS\event_groups.c
+fly\event_groups.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+fly\event_groups.o: ./freeRTOS/include/FreeRTOS.h
+fly\event_groups.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\event_groups.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\event_groups.o: ./freeRTOS/FreeRTOSConfig.h
+fly\event_groups.o: ./freeRTOS/include/projdefs.h
+fly\event_groups.o: ./freeRTOS/include/portable.h
+fly\event_groups.o: ./freeRTOS/include/deprecated_definitions.h
+fly\event_groups.o: ./freeRTOS/portable/portmacro.h
+fly\event_groups.o: ./freeRTOS/include/mpu_wrappers.h
+fly\event_groups.o: ./freeRTOS/include/task.h
+fly\event_groups.o: ./freeRTOS/include/list.h
+fly\event_groups.o: ./freeRTOS/include/timers.h
+fly\event_groups.o: ./freeRTOS/include/event_groups.h

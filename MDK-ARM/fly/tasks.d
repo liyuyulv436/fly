@@ -1,0 +1,16 @@
+fly\tasks.o: freeRTOS\tasks.c
+fly\tasks.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+fly\tasks.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+fly\tasks.o: ./freeRTOS/include/FreeRTOS.h
+fly\tasks.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\tasks.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\tasks.o: ./freeRTOS/FreeRTOSConfig.h
+fly\tasks.o: ./freeRTOS/include/projdefs.h
+fly\tasks.o: ./freeRTOS/include/portable.h
+fly\tasks.o: ./freeRTOS/include/deprecated_definitions.h
+fly\tasks.o: ./freeRTOS/portable/portmacro.h
+fly\tasks.o: ./freeRTOS/include/mpu_wrappers.h
+fly\tasks.o: ./freeRTOS/include/task.h
+fly\tasks.o: ./freeRTOS/include/list.h
+fly\tasks.o: ./freeRTOS/include/timers.h
+fly\tasks.o: ./freeRTOS/include/stack_macros.h

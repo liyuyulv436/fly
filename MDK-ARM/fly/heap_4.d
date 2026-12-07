@@ -1,0 +1,14 @@
+fly\heap_4.o: freeRTOS\portable\heap_4.c
+fly\heap_4.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+fly\heap_4.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+fly\heap_4.o: ./freeRTOS/include/FreeRTOS.h
+fly\heap_4.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\heap_4.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\heap_4.o: ./freeRTOS/FreeRTOSConfig.h
+fly\heap_4.o: ./freeRTOS/include/projdefs.h
+fly\heap_4.o: ./freeRTOS/include/portable.h
+fly\heap_4.o: ./freeRTOS/include/deprecated_definitions.h
+fly\heap_4.o: ./freeRTOS/portable/portmacro.h
+fly\heap_4.o: ./freeRTOS/include/mpu_wrappers.h
+fly\heap_4.o: ./freeRTOS/include/task.h
+fly\heap_4.o: ./freeRTOS/include/list.h

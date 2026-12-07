@@ -1,0 +1,14 @@
+fly\stream_buffer.o: freeRTOS\stream_buffer.c
+fly\stream_buffer.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+fly\stream_buffer.o: E:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+fly\stream_buffer.o: ./freeRTOS/include/FreeRTOS.h
+fly\stream_buffer.o: E:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+fly\stream_buffer.o: ./freeRTOS/FreeRTOSConfig.h
+fly\stream_buffer.o: ./freeRTOS/include/projdefs.h
+fly\stream_buffer.o: ./freeRTOS/include/portable.h
+fly\stream_buffer.o: ./freeRTOS/include/deprecated_definitions.h
+fly\stream_buffer.o: ./freeRTOS/portable/portmacro.h
+fly\stream_buffer.o: ./freeRTOS/include/mpu_wrappers.h
+fly\stream_buffer.o: ./freeRTOS/include/task.h
+fly\stream_buffer.o: ./freeRTOS/include/list.h
+fly\stream_buffer.o: ./freeRTOS/include/stream_buffer.h
